@@ -210,6 +210,43 @@ video {
   margin-bottom: 2rem;
 }
 
+/* featured work */
+
+iframe {
+  width: 560px;
+  height: 315px;
+}
+
+#featured-work {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+  background-color: #171834;
+  padding: 2rem;
+}
+
+#featured-work-tag {
+  text-transform: uppercase;
+  font-style: italic;
+  padding-bottom: 2rem;
+}
+
+#omnicom-div {
+  width: 50%;
+  text-align: left;
+  font-size: 1.3rem;
+  padding-left: 4rem;
+}
+
+#omnicom-quote {
+  padding: 2rem 0;
+}
+
+#omnicom {
+  
+}
+
 /* testimonials */
 
 #testimonials {
@@ -386,11 +423,12 @@ footer {
   }
 
   #name-and-logo {
+    align-items: center;
+    justify-content: center;
     padding-bottom: 1rem;
   }
 
   #tagline {
-    text-align: left;
     padding-bottom: 0.5rem;
   }
 
@@ -430,6 +468,16 @@ footer {
   #logos {
     flex-wrap: wrap;
     justify-content: space-evenly;
+  }
+
+  iframe {
+    height: 200px;
+    width: 300px;
+  }
+
+  #omnicom-div {
+    width: 90%;
+    padding: 0;
   }
 
   #testimonials {
